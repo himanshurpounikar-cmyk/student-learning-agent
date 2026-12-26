@@ -1,5 +1,3 @@
-# student-learning-agent
-A personalized student learning and academic assistant that explains concepts, creates study plans, generates practice quizzes and answers course questions using uploaded study material.
 # Student Learning Agent
 
 **Personalized Student Learning and Academic Assistant Agent**
